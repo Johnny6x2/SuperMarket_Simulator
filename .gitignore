@@ -1,0 +1,7 @@
+# Ignore data folder and all CSVs to prevent GitHub size errors
+data/
+*.csv
+*.zip
+
+# Ignore Jupyter Notebook hidden checkpoints
+.ipynb_checkpoints/
