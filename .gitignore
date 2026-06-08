@@ -1,7 +1,10 @@
-# Ignore data folder and all CSVs to prevent GitHub size errors
-data/
-*.csv
-*.zip
+#Ignore the data folder generally
+data/*
 
-# Ignore Jupyter Notebook hidden checkpoints
+#WHITELIST: Force Git to upload these specific files
+!data/customer_info.csv
+!data/customer_basket.csv
+!data/final_clusters.csv
+
+#Ignore Jupyter Notebook hidden checkpoints
 .ipynb_checkpoints/

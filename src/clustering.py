@@ -30,7 +30,7 @@ def apply_kmeans(scaled_df: pd.DataFrame, original_index: str, optimal_k: int, o
     
     output_df.to_csv(output_filepath, index=False)
     
-    print(f"Success! {len(output_df)} customers assigned to {optimal_k} clusters.")
+    print(f"{len(output_df)} customers assigned to {optimal_k} clusters.")
     print(f"File saved to: {output_filepath}")
     
     return output_df, final_kmeans

@@ -39,6 +39,16 @@ def clean_info(filepath: str) -> pd.DataFrame:
     # Calculate Euclidean distance from the center
     df['Distance_from_Store'] = np.sqrt((df['latitude'] - center_lat)**2 + (df['longitude'] - center_lon)**2)
     df = df.drop(columns = ['latitude', 'longitude'])
+    
+    #Fixing outliers and invalid values:
+    df['percentage_of_products_bought_promotion'] = df['percentage_of_products_bought_promotion'].clip(lower = 0.0, upper = 1.0)
+    df['Customer_Tenure'] = df['Customer_Tenure'].clip(lower = 0.0)
+    
+    #Capping extreme outliers at the 99th percentile
+    cols_to_cap = ['Total_Dependents'] + [col for col in df.columns if 'spend' in col]
+    for col in cols_to_cap:
+        upper_limit = df[col].quantile(0.99)
+        df[col] = df[col].clip(upper = upper_limit)
 
     #One-Hot Encoding to convert 'Education_Level' and 'customer_gender' into 1s and 0s
     df = pd.get_dummies(df, columns = ['Education_Level', 'customer_gender'], dtype = int)
