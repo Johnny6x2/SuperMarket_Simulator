@@ -1,7 +1,7 @@
 import pandas as pd
 from mlxtend.frequent_patterns import apriori, association_rules
 
-def find_cluster_rules(basket_df: pd.DataFrame, cluster_customers: list, min_support = 0.05, min_lift = 1.2) -> pd.DataFrame:
+def find_cluster_rules(basket_df: pd.DataFrame, cluster_customers: list, min_support = 0.05, min_lift = 1.2) -> list:
     '''Finds association rules for a specific group of customers using the Apriori algorithm.'''
     #Filter baskets to only include those the specified cluster ones
     cluster_baskets = basket_df[basket_df['customer_id'].isin(cluster_customers)]
