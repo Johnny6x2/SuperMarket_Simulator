@@ -36,7 +36,6 @@ def clean_info(filepath: str) -> pd.DataFrame:
     # Calculate the median location (roughly the store's location)
     center_lat = df['latitude'].median()
     center_lon = df['longitude'].median()
-    # Calculate Euclidean distance from the center
     df['Distance_from_Store'] = np.sqrt((df['latitude'] - center_lat)**2 + (df['longitude'] - center_lon)**2)
     df = df.drop(columns = ['latitude', 'longitude'])
     

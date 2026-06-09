@@ -22,7 +22,7 @@ def apply_kmeans(scaled_df: pd.DataFrame, original_index: str, optimal_k: int, o
     '''Fits the final K-Means model and saves the customer_id and cluster assignments to a CSV.'''
     
     #Fit the final model
-    final_kmeans = KMeans(n_clusters=optimal_k, random_state=42, n_init=10)
+    final_kmeans = KMeans(n_clusters = optimal_k, random_state = 42, n_init = 10)
     cluster_labels = final_kmeans.fit_predict(scaled_df)
     
     #Final dataframe with customer_id and cluster labels
