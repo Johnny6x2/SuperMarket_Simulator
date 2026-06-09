@@ -164,7 +164,6 @@ if not df_clusters.empty:
         chart = base.mark_bar(color = '#43a047').interactive()
         st.altair_chart(chart, use_container_width = True)
 
-
     #TAB 2: CUSTOMER PROFILES
     with tab2:
         st.header("👥 Profile Explorer")
@@ -208,7 +207,6 @@ if not df_clusters.empty:
 
             else:
                 st.error("Error: Could not identify spending columns for the selected cluster.")
-
 
     #TAB 3: TARGETED CAMPAIGNS
     with tab3:

@@ -22,7 +22,7 @@ def find_cluster_rules(basket_df: pd.DataFrame, cluster_customers: list, min_sup
     if frequent_itemsets.empty:
         return pd.DataFrame()
         
-    #Generate the Rules
+    #Generate the rules
     rules = association_rules(frequent_itemsets, metric = "lift", min_threshold = min_lift)
     rules['antecedents'] = rules['antecedents'].apply(lambda x: list(x)[0])
     rules['consequents'] = rules['consequents'].apply(lambda x: list(x)[0])

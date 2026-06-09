@@ -2,7 +2,6 @@ from sklearn.cluster import KMeans
 from sklearn.metrics import silhouette_score
 import pandas as pd
 
-
 def evaluate_kmeans(scaled_df: pd.DataFrame, max_k = 10) -> tuple[range, list, list]:
     '''Tests multiple K-Means models to find the optimal number of clusters. Returns the inertias and silhouette scores for plotting.'''
     

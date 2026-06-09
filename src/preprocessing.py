@@ -3,7 +3,6 @@ import pandas as pd
 import numpy as np
 from sklearn.preprocessing import StandardScaler
 
-
 def clean_info(filepath: str) -> pd.DataFrame:
     '''Loads the dataset, removes rows with missing values, converts the 'Date' column to datetime, and the 'Sales' column to numeric.'''
     df = pd.read_csv(filepath)

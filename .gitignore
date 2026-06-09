@@ -8,3 +8,7 @@ data/*
 
 #Ignore Jupyter Notebook hidden checkpoints
 .ipynb_checkpoints/
+
+# Ignore Python cache files
+__pycache__/
+*.pyc

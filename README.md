@@ -8,7 +8,7 @@ An interactive Data Science dashboard built with Streamlit that transforms raw s
 > * **Juan Mendes** - *20241804*
 
 ## The Objective
-Modern supermarkets collect massive amounts of data, but raw data doesn't drive sales, actionable insights do. This project moves beyond static reporting by providing an interactive dashboard for marketing teams to explore customer personas and deploy targeted cross-selling campaigns based on real purchasing behavior.
+Modern supermarkets collect massive amounts of data, but raw data doesn't drive sales, actionable insights do. This project moves beyond static reporting by providing an interactive dashboard for marketing teams to explore customer personas and deploy targeted cross-selling campaigns based on real purchasing behaviour.
 
 ## App Features
 This Streamlit dashboard is divided into three actionable sections:
@@ -18,7 +18,6 @@ This Streamlit dashboard is divided into three actionable sections:
 
 ## The Data Science Engine
 Under the hood, this application is powered by a unsupervised machine learning pipeline:
-
 * **1. K-Means Clustering (Customer Segmentation):** Using `scikit-learn`, the customer base was segmented into **7 distinct profiles** based on their scaled lifetime spend, visit frequency, and shopping hours. Highlights include:
   * *The Grocery Whales:* Massive bulk spenders.
   * *The Tech & Evening Singles:* High electronics/alcohol spend after 5:00 PM.
@@ -34,7 +33,6 @@ Under the hood, this application is powered by a unsupervised machine learning p
 
 ## How to Run Locally
 To run this interactive dashboard on your own machine:
-
 1. Clone this repository.
 2. Ensure you have the required dependencies installed:
    ```bash
