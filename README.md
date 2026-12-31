@@ -4,8 +4,8 @@ An interactive Data Science dashboard built with Streamlit that transforms raw s
 > **Academic Context:** This project was developed as the final evaluation for **Machine Learning 2**. It demonstrates the end-to-end application of unsupervised machine learning to solve a realistic retail business problem.
 >
 > **Project Authors:**
-> * **João Marques** - *20241771*
-> * **Juan Mendes** - *20241804*
+> * **João Marques**
+> * **Juan Mendes**
 
 ## The Objective
 Modern supermarkets collect massive amounts of data, but raw data doesn't drive sales, actionable insights do. This project moves beyond static reporting by providing an interactive dashboard for marketing teams to explore customer personas and deploy targeted cross-selling campaigns based on real purchasing behaviour.
